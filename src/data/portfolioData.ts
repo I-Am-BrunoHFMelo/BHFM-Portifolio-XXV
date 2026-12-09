@@ -123,18 +123,18 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         degree: "Pós-Graduação Lato Sensu em Engenharia de Testes de Software com IA (IARTES)",
         institution: "Universidade Federal do Acre em parceria com Motorola Mobility",
         period: "2026 – 2027",
-        status: "Em andamento (CR atual: 9,65)",
-        notes: "Especialização noturna com foco em testes inteligentes, automação, TDD/BDD e confiabilidade de sistemas. Coeficiente de Rendimento (CR) atual: 9,65."
+        status: "Em andamento",
+        notes: "Especialização noturna aplicada em testes inteligentes, automação, TDD/BDD e confiabilidade de sistemas."
       },
       {
         degree: "Bacharelado em Sistemas de Informação",
         institution: "Universidade Federal do Acre (UFAC)",
         period: "2019 – 2025",
         status: "Concluído",
-        notes: "Formação sólida em algoritmos e engenharia de software. Trabalho de Conclusão de Curso (TCC) aprovado com Nota 10,0."
+        notes: "Formação em algoritmos, arquitetura e engenharia de software, com pesquisa de conclusão desdobrada em artigo publicado na SBC (BraSNAM 2026)."
       },
       {
-        degree: "Web Academy – Capacitação em Desenvolvimento Full-Stack (300h)",
+        degree: "Web Academy – Capacitação em Desenvolvimento Full-Stack",
         institution: "Universidade Federal do Acre em parceria com Motorola Mobility",
         period: "2025",
         status: "Concluído",
@@ -144,15 +144,15 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         degree: "Núcleo de Apoio à Inclusão (NAI / UFAC) — Tecnologia Assistiva & Acessibilidade",
         institution: "Universidade Federal do Acre (UFAC)",
         period: "2023 – 2024",
-        status: "Concluído (1.360h)",
-        notes: "Bolsista com 1.360 horas dedicadas a tecnologia assistiva, acessibilidade computacional, suporte pedagógico-técnico e manutenção do portal CMS Plone do PPGCC/UFAC."
+        status: "Concluído",
+        notes: "Atuação em tecnologia assistiva, acessibilidade computacional, suporte técnico-pedagógico e manutenção do portal CMS Plone do PPGCC/UFAC."
       },
       {
-        degree: "N.A.V.E. Tech Acre – Empreendedorismo e Tecnologias Avançadas (230h)",
+        degree: "N.A.V.E. Tech Acre – Empreendedorismo e Tecnologias Avançadas",
         institution: "Universidade Federal do Acre em parceria com Samsung",
         period: "2022",
         status: "Concluído",
-        notes: "Capacitação de 230h em Desenvolvimento Web/Mobile, IoT, Análise de Dados com IA, Design Sprint e Lean Startup, culminando em protótipo no Figma, Business Model Canvas e pitch de marketplace médico."
+        notes: "Programa em Desenvolvimento Web/Mobile, IoT, Análise de Dados com IA, Design Sprint e Lean Startup, culminando em protótipo no Figma, Business Model Canvas e pitch de marketplace médico."
       }
     ],
     mainQuests: [
@@ -211,7 +211,7 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
           "Arquitetei pipeline de mineração concorrente em Python com ThreadPoolExecutor para coleta de postagens e threads via AT Protocol sob restrições rígidas de rate limit.",
           "Implementei renovação automática de sessão e tratamento robusto de falhas com retries exponenciais sem perda de estado.",
           "Executei pré-processamento semântico com spaCy/NLTK, análise de sentimentos com o léxico LeIA e modelagem de tópicos via Latent Dirichlet Allocation (LDA) com Gensim.",
-          "Base do TCC (Nota 10,0), publicado e indexado nos Anais do XV BraSNAM 2026 (DOI: 10.5753/brasnam.2026.22262) em coautoria com Raoni Simoes Ferreira e Catarina de Souza Costa."
+          "Pesquisa publicada e indexada nos Anais do XV BraSNAM 2026 (DOI: 10.5753/brasnam.2026.22262) em coautoria com Raoni Simoes Ferreira e Catarina de Souza Costa."
         ],
         metrics: [
           "+126 mil postagens em português (126.164)",
@@ -294,7 +294,7 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         description: [
           "Implementou testes de aceitação orientados a comportamento (BDD) com Cucumber e especificações executáveis em Gherkin em português, estabelecendo documentação viva.",
           "Desenvolveu regras de negócio para cálculo de empréstimos e multas sob abordagem guiada por testes (TDD) com JUnit 5.",
-          "Projeto desenvolvido no âmbito da especialização IARTES (Motorola/UFAC) com Coeficiente de Rendimento (CR) 9,65."
+          "Projeto desenvolvido na especialização IARTES (parceria Motorola Mobility / UFAC) aplicando engenharia de qualidade orientada a domínio."
         ],
         metrics: ["Testes BDD em Gherkin", "TDD & JUnit 5", "Documentação viva da regra de negócio"],
         stack: ["Java", "Cucumber", "Gherkin", "JUnit 5", "TDD", "Maven"],
@@ -356,52 +356,51 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         category: "Backend & Arquitetura de APIs",
         iconName: "server",
         skills: [
-          { name: "Java (Spring Boot)", level: "Avançado", description: "Spring Security, JPA/Hibernate, Maven, Injeção de Dependências" },
-          { name: "Python (Django / DRF)", level: "Avançado", description: "APIs RESTful, Django ORM, Serializers, Autonomia em Arquitetura" },
-          { name: "Segurança & Autenticação", level: "Avançado", description: "JWT, RBAC Contextual por Projeto, Sanitização de Parâmetros" },
-          { name: "Contratos de API", level: "Avançado", description: "OpenAPI / Swagger (30+ endpoints), Padrão de Erros RFC 7807" }
+          { name: "Java (Spring Boot)", level: "", description: "Spring Security, JPA/Hibernate, Maven, Injeção de Dependências" },
+          { name: "Python (Django / DRF)", level: "", description: "APIs RESTful, Django ORM, Serializers, Autonomia em Arquitetura" },
+          { name: "Segurança & Autenticação", level: "", description: "JWT, RBAC Contextual por Projeto, Sanitização de Parâmetros" },
+          { name: "Contratos de API", level: "", description: "OpenAPI / Swagger (30+ endpoints), Padrão de Erros RFC 7807" }
         ]
       },
       {
         category: "Qualidade & Testes de Software",
         iconName: "check-circle",
         skills: [
-          { name: "TDD & JUnit 5 / Mockito", level: "Avançado", description: "Test-Driven Development, testes unitários e de integração, mocks e asserções rigorosas" },
-          { name: "BDD com Cucumber & Gherkin", level: "Avançado", description: "Especificações executáveis em linguagem ubíqua (Gherkin), documentação viva e testes de aceitação" },
-          { name: "PyTest & Testes em Python", level: "Avançado", description: "Fixtures, testes parametrizados, cobertura de testes e validação funcional de código" },
-          { name: "Análise Estática & AST / mypy", level: "Avançado", description: "mypy, Pylint, inspeção sintática via AST nativo em Python e gates com baseline relativo" },
-          { name: "Especialização IARTES (Motorola / UFAC)", level: "CR Atual: 9,65", description: "Pós-Graduação em Engenharia de Testes de Software com IA em parceria com a Motorola Mobility" }
+          { name: "TDD & JUnit 5 / Mockito", level: "", description: "Test-Driven Development, testes unitários e de integração, mocks e asserções rigorosas" },
+          { name: "BDD com Cucumber & Gherkin", level: "", description: "Especificações executáveis em linguagem ubíqua (Gherkin), documentação viva e testes de aceitação" },
+          { name: "PyTest & Testes em Python", level: "", description: "Fixtures, testes parametrizados, cobertura de testes e validação funcional de código" },
+          { name: "Análise Estática & AST / mypy", level: "", description: "mypy, Pylint, inspeção sintática via AST nativo em Python e gates com baseline relativo" }
         ]
       },
       {
         category: "IA Aplicada, Deep Learning & Dados",
         iconName: "cpu",
         skills: [
-          { name: "Deep Learning & Transformers", level: "Prático / Pesquisa", description: "TensorFlow/Keras, PyTorch, Hugging Face (transformers/datasets), Encoder-Decoder & Cross-Attention" },
-          { name: "Sistemas Multi-Agente & LLMs", level: "Avançado", description: "Ollama (gpt-oss, Qwen2.5-Coder, DeepSeek-Coder-V2), RefactorBench, Orquestração com 4 Agentes" },
-          { name: "Processamento de Linguagem Natural", level: "Avançado", description: "spaCy, NLTK, VADER/LeIA, Gensim (LDA), Aspect-Based Sentiment Analysis & Tokenização Subword" },
-          { name: "Lógica Difusa (Fuzzy Logic)", level: "Avançado", description: "Sistemas Mamdani, Funções de Pertinência, Scikit-Fuzzy" },
-          { name: "Processamento Concorrente", level: "Avançado", description: "ThreadPoolExecutor, Controle de Rate Limit, Exponential Retries" }
+          { name: "Deep Learning & Transformers", level: "", description: "TensorFlow/Keras, PyTorch, Hugging Face (transformers/datasets), Encoder-Decoder & Cross-Attention" },
+          { name: "Sistemas Multi-Agente & LLMs", level: "", description: "Ollama (gpt-oss, Qwen2.5-Coder, DeepSeek-Coder-V2), RefactorBench, Orquestração com 4 Agentes" },
+          { name: "Processamento de Linguagem Natural", level: "", description: "spaCy, NLTK, VADER/LeIA, Gensim (LDA), Aspect-Based Sentiment Analysis & Tokenização Subword" },
+          { name: "Lógica Difusa (Fuzzy Logic)", level: "", description: "Sistemas Mamdani, Funções de Pertinência, Scikit-Fuzzy" },
+          { name: "Processamento Concorrente", level: "", description: "ThreadPoolExecutor, Controle de Rate Limit, Exponential Retries" }
         ]
       },
       {
         category: "Frontend, Mobile & Aplicações Web",
         iconName: "layout",
         skills: [
-          { name: "Angular 19/20 & TypeScript", level: "Intermediário-Avançado", description: "Componentes Standalone, Route Guards, Interceptors, RxJS" },
-          { name: "Ionic 8, Capacitor & Android (SDK 34)", level: "Intermediário", description: "Apps offline-first com Dexie.js (IndexedDB), Android nativo Java, Room DB e Canvas 2D" },
-          { name: "Astro 5, HTML5, CSS3 & Tailwind", level: "Avançado", description: "Islands Architecture, Design Responsivo, Acessibilidade e Web Audio API" },
-          { name: "Tempo Real & WebSockets", level: "Intermediário", description: "Laravel Reverb, Event Broadcasting, Atualizações Live" }
+          { name: "Angular 19/20 & TypeScript", level: "", description: "Componentes Standalone, Route Guards, Interceptors, RxJS" },
+          { name: "Ionic 8, Capacitor & Android (SDK 34)", level: "", description: "Apps offline-first com Dexie.js (IndexedDB), Android nativo Java, Room DB e Canvas 2D" },
+          { name: "Astro 5, HTML5, CSS3 & Tailwind", level: "", description: "Islands Architecture, Design Responsivo, Acessibilidade e Web Audio API" },
+          { name: "Tempo Real & WebSockets", level: "", description: "Laravel Reverb, Event Broadcasting, Atualizações Live" }
         ]
       },
       {
         category: "Bancos de Dados, DevOps & Processos",
         iconName: "database",
         skills: [
-          { name: "Bancos de Dados Relacionais", level: "Avançado", description: "MySQL, PostgreSQL, SQLite, Queries Customizadas, Paginação" },
-          { name: "DevOps & Containers", level: "Intermediário", description: "Docker, CI/CD Pipelines, GitHub Actions, Deploy Cloud" },
-          { name: "Metodologias Ágeis", level: "Praticante / SM", description: "Atuação como Scrum Master, Gestão de Backlog, Mediação com Cliente" },
-          { name: "Git & Controle de Versão", level: "Avançado", description: "Branching workflows, Pull Requests, Code Review" }
+          { name: "Bancos de Dados Relacionais", level: "", description: "MySQL, PostgreSQL, SQLite, Queries Customizadas, Paginação" },
+          { name: "DevOps & Containers", level: "", description: "Docker, CI/CD Pipelines, GitHub Actions, Deploy Cloud" },
+          { name: "Metodologias Ágeis", level: "", description: "Atuação como Scrum Master, Gestão de Backlog, Mediação com Cliente" },
+          { name: "Git & Controle de Versão", level: "", description: "Branching workflows, Pull Requests, Code Review" }
         ]
       }
     ],
@@ -477,18 +476,18 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         degree: "Postgraduate Specialization in AI-Driven Software Testing (IARTES)",
         institution: "Federal University of Acre in partnership with Motorola Mobility",
         period: "2026 – 2027",
-        status: "In Progress (Current GPA/CR: 9.65)",
-        notes: "Evening specialization focused on AI-assisted test automation, TDD/BDD, quality engineering, and system reliability. Current GPA (CR): 9.65."
+        status: "In Progress",
+        notes: "Evening applied specialization focused on AI-assisted test automation, TDD/BDD, quality engineering, and system reliability."
       },
       {
         degree: "B.S. in Information Systems",
         institution: "Federal University of Acre (UFAC)",
         period: "2019 – 2025",
         status: "Completed",
-        notes: "Solid foundation in computer science and software engineering. Bachelor's thesis (TCC) graded with maximum score (10.0 / 10.0)."
+        notes: "Solid foundation in algorithms, software architecture, and engineering, with capstone research published at SBC (BraSNAM 2026)."
       },
       {
-        degree: "Web Academy – Full-Stack Web Development Program (300h)",
+        degree: "Web Academy – Full-Stack Web Development Program",
         institution: "Federal University of Acre in partnership with Motorola Mobility",
         period: "2025",
         status: "Completed",
@@ -498,15 +497,15 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         degree: "Accessibility & Assistive Technology Fellowship (NAI / UFAC)",
         institution: "Federal University of Acre (UFAC)",
         period: "2023 – 2024",
-        status: "Completed (1,360h)",
-        notes: "Scholarship fellow completing 1,360 hours dedicated to assistive technology, digital accessibility, specialized student support, and Plone CMS maintenance for the PPGCC/UFAC portal."
+        status: "Completed",
+        notes: "Fellowship dedicated to assistive technology, digital accessibility, specialized technical support, and Plone CMS maintenance for the PPGCC/UFAC portal."
       },
       {
-        degree: "N.A.V.E. Tech Acre – Entrepreneurship and Advanced Technologies (230h)",
+        degree: "N.A.V.E. Tech Acre – Entrepreneurship and Advanced Technologies",
         institution: "Federal University of Acre in partnership with Samsung",
         period: "2022",
         status: "Completed",
-        notes: "230-hour program covering Web/Mobile Development, IoT, AI Data Analysis, Design Sprint, and Lean Startup, culminating in Figma prototyping, Business Model Canvas, and medical marketplace pitch."
+        notes: "Program covering Web/Mobile Development, IoT, AI Data Analysis, Design Sprint, and Lean Startup, culminating in Figma prototyping, Business Model Canvas, and a medical marketplace pitch."
       }
     ],
     mainQuests: [
@@ -565,7 +564,7 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
           "Architected concurrent mining pipeline with Python ThreadPoolExecutor to collect posts and conversation threads via AT Protocol under strict rate limit constraints.",
           "Implemented automatic session renewal and failover handling with exponential backoff retries and zero state loss.",
           "Conducted semantic preprocessing with spaCy/NLTK, sentiment classification using the LeIA lexicon, and unsupervised topic modeling via Latent Dirichlet Allocation (LDA) with Gensim.",
-          "Foundation of B.S. Thesis (Grade 10.0/10.0), peer-reviewed and published at XV BraSNAM 2026 (DOI: 10.5753/brasnam.2026.22262) with co-authors Raoni Simoes Ferreira and Catarina de Souza Costa."
+          "Peer-reviewed research published and indexed in the Proceedings of XV BraSNAM 2026 (DOI: 10.5753/brasnam.2026.22262) with co-authors Raoni Simoes Ferreira and Catarina de Souza Costa."
         ],
         metrics: [
           "+126,000 Portuguese posts (126,164 collected)",
@@ -648,7 +647,7 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         description: [
           "Implemented behavior-driven development (BDD) acceptance tests using Cucumber and executable Gherkin specifications as living documentation.",
           "Engineered loan calculation and fine penalty business logic under rigorous test-driven development (TDD) practices with JUnit 5.",
-          "Developed as part of the IARTES Postgraduate specialization (Motorola/UFAC) with current GPA / CR of 9.65."
+          "Developed within the IARTES specialization (Motorola Mobility / UFAC partnership), applying domain-focused quality engineering."
         ],
         metrics: ["BDD Gherkin Acceptance Suites", "TDD & JUnit 5 Testing", "Living Documentation"],
         stack: ["Java", "Cucumber", "Gherkin", "JUnit 5", "TDD", "Maven"],
@@ -710,52 +709,51 @@ export const portfolioContent: Record<'pt' | 'en', PortfolioData> = {
         category: "Backend & API Architecture",
         iconName: "server",
         skills: [
-          { name: "Java (Spring Boot)", level: "Advanced", description: "Spring Security, JPA/Hibernate, Maven, Dependency Injection" },
-          { name: "Python (Django / DRF)", level: "Advanced", description: "RESTful APIs, Django ORM, Serializers, Architectural Autonomy" },
-          { name: "Security & Auth", level: "Advanced", description: "JWT, Contextual Project RBAC, Parameter Sanitization" },
-          { name: "API Contracts", level: "Advanced", description: "OpenAPI / Swagger (30+ endpoints), RFC 7807 Error Formatting" }
+          { name: "Java (Spring Boot)", level: "", description: "Spring Security, JPA/Hibernate, Maven, Dependency Injection" },
+          { name: "Python (Django / DRF)", level: "", description: "RESTful APIs, Django ORM, Serializers, Architectural Autonomy" },
+          { name: "Security & Auth", level: "", description: "JWT, Contextual Project RBAC, Parameter Sanitization" },
+          { name: "API Contracts", level: "", description: "OpenAPI / Swagger (30+ endpoints), RFC 7807 Error Formatting" }
         ]
       },
       {
         category: "Software Quality & Testing",
         iconName: "check-circle",
         skills: [
-          { name: "TDD & JUnit 5 / Mockito", level: "Advanced", description: "Test-Driven Development, unit and integration suites, mocking, and rigorous assertions" },
-          { name: "BDD with Cucumber & Gherkin", level: "Advanced", description: "Executable specifications in ubiquitous language (Gherkin), living documentation, and acceptance tests" },
-          { name: "PyTest & Python Testing", level: "Advanced", description: "Fixtures, parameterized tests, test coverage, and functional verification of code" },
-          { name: "Static Analysis & AST / mypy", level: "Advanced", description: "mypy, Pylint, native Python AST syntax inspection, and relative-baseline gates" },
-          { name: "IARTES Specialization (Motorola / UFAC)", level: "Current GPA: 9.65", description: "Postgraduate degree in AI-Driven Software Test Engineering in partnership with Motorola Mobility" }
+          { name: "TDD & JUnit 5 / Mockito", level: "", description: "Test-Driven Development, unit and integration suites, mocking, and rigorous assertions" },
+          { name: "BDD with Cucumber & Gherkin", level: "", description: "Executable specifications in ubiquitous language (Gherkin), living documentation, and acceptance tests" },
+          { name: "PyTest & Python Testing", level: "", description: "Fixtures, parameterized tests, test coverage, and functional verification of code" },
+          { name: "Static Analysis & AST / mypy", level: "", description: "mypy, Pylint, native Python AST syntax inspection, and relative-baseline gates" }
         ]
       },
       {
         category: "Applied AI, Deep Learning & Data",
         iconName: "cpu",
         skills: [
-          { name: "Deep Learning & Transformers", level: "Applied / Research", description: "TensorFlow/Keras, PyTorch, Hugging Face (transformers/datasets), Encoder-Decoder & Cross-Attention" },
-          { name: "Multi-Agent Systems & LLMs", level: "Advanced", description: "Ollama (gpt-oss, Qwen2.5-Coder, DeepSeek-Coder-V2), RefactorBench, 4-Agent Orchestration" },
-          { name: "Natural Language Processing", level: "Advanced", description: "spaCy, NLTK, VADER/LeIA, Gensim (LDA), Aspect-Based Sentiment Analysis & Subword Tokenization" },
-          { name: "Fuzzy Logic Systems", level: "Advanced", description: "Mamdani Inference, Membership Functions, Scikit-Fuzzy" },
-          { name: "Concurrent Processing", level: "Advanced", description: "ThreadPoolExecutor, Rate Limit Throttling, Exponential Retries" }
+          { name: "Deep Learning & Transformers", level: "", description: "TensorFlow/Keras, PyTorch, Hugging Face (transformers/datasets), Encoder-Decoder & Cross-Attention" },
+          { name: "Multi-Agent Systems & LLMs", level: "", description: "Ollama (gpt-oss, Qwen2.5-Coder, DeepSeek-Coder-V2), RefactorBench, 4-Agent Orchestration" },
+          { name: "Natural Language Processing", level: "", description: "spaCy, NLTK, VADER/LeIA, Gensim (LDA), Aspect-Based Sentiment Analysis & Subword Tokenization" },
+          { name: "Fuzzy Logic Systems", level: "", description: "Mamdani Inference, Membership Functions, Scikit-Fuzzy" },
+          { name: "Concurrent Processing", level: "", description: "ThreadPoolExecutor, Rate Limit Throttling, Exponential Retries" }
         ]
       },
       {
         category: "Frontend, Mobile & Web Apps",
         iconName: "layout",
         skills: [
-          { name: "Angular 19/20 & TypeScript", level: "Intermediate-Advanced", description: "Standalone Components, Route Guards, Interceptors, RxJS" },
-          { name: "Ionic 8, Capacitor & Android (SDK 34)", level: "Intermediate", description: "Offline-first apps with Dexie.js (IndexedDB), native Java Android, Room DB, and 2D Canvas" },
-          { name: "Astro 5, HTML5, CSS3 & Tailwind", level: "Advanced", description: "Islands Architecture, Responsive Layouts, Web Accessibility, and Web Audio API" },
-          { name: "Real-Time & WebSockets", level: "Intermediate", description: "Laravel Reverb, Event Broadcasting, Live Feeds" }
+          { name: "Angular 19/20 & TypeScript", level: "", description: "Standalone Components, Route Guards, Interceptors, RxJS" },
+          { name: "Ionic 8, Capacitor & Android (SDK 34)", level: "", description: "Offline-first apps with Dexie.js (IndexedDB), native Java Android, Room DB, and 2D Canvas" },
+          { name: "Astro 5, HTML5, CSS3 & Tailwind", level: "", description: "Islands Architecture, Responsive Layouts, Web Accessibility, and Web Audio API" },
+          { name: "Real-Time & WebSockets", level: "", description: "Laravel Reverb, Event Broadcasting, Live Feeds" }
         ]
       },
       {
         category: "Databases, DevOps & Agile",
         iconName: "database",
         skills: [
-          { name: "Relational Databases", level: "Advanced", description: "MySQL, PostgreSQL, SQLite, Custom Queries, Pagination" },
-          { name: "DevOps & Containers", level: "Intermediate", description: "Docker, CI/CD Pipelines, GitHub Actions, Cloud Deployments" },
-          { name: "Agile Practices", level: "Practitioner / SM", description: "Served as Scrum Master, Backlog Refinement, Stakeholder Alignment" },
-          { name: "Git & Version Control", level: "Advanced", description: "Branching workflows, Pull Requests, Code Review" }
+          { name: "Relational Databases", level: "", description: "MySQL, PostgreSQL, SQLite, Custom Queries, Pagination" },
+          { name: "DevOps & Containers", level: "", description: "Docker, CI/CD Pipelines, GitHub Actions, Cloud Deployments" },
+          { name: "Agile Practices", level: "", description: "Served as Scrum Master, Backlog Refinement, Stakeholder Alignment" },
+          { name: "Git & Version Control", level: "", description: "Branching workflows, Pull Requests, Code Review" }
         ]
       }
     ],
