@@ -145,7 +145,7 @@ const en = portfolioContent.en;
         <!-- Phone -->
         <div class="px-4 py-2 text-xs font-mono text-slate-500 dark:text-slate-400 flex items-center gap-2">
           <span>📞</span>
-          <a href={`tel:${pt.personal.phone}`} class="hover:text-amano-cyan dark:hover:text-crystal-blue transition-colors">
+          <a href={`tel:${pt.personal.phone.replace(/[^\d+]/g, '')}`} class="hover:text-amano-cyan dark:hover:text-crystal-blue transition-colors">
             {pt.personal.phone}
           </a>
         </div>

@@ -156,18 +156,49 @@ const en = portfolioContent.en;
 </section>
 
 <script>
+  import { playCursorSound } from '../utils/sound';
 
-  const menuItems = document.querySelectorAll('.ff-menu-item');
-  if (menuItems.length > 0) {
-    const firstHand = menuItems[0].querySelector('.ff-cursor-hand');
-    firstHand?.classList.remove('opacity-0');
+  const menuItems = Array.from(document.querySelectorAll<HTMLLIElement>('.ff-menu-item'));
+  let selectedIndex = 0;
+
+  function setSelected(idx: number) {
+    if (menuItems.length === 0) return;
+    selectedIndex = (idx + menuItems.length) % menuItems.length;
+    menuItems.forEach((item, i) => {
+      const hand = item.querySelector('.ff-cursor-hand');
+      if (i === selectedIndex) {
+        hand?.classList.remove('opacity-0');
+      } else {
+        hand?.classList.add('opacity-0');
+      }
+    });
   }
 
-  menuItems.forEach((item) => {
-    item.addEventListener('mouseenter', () => {
-      menuItems.forEach(i => i.querySelector('.ff-cursor-hand')?.classList.add('opacity-0'));
-      item.querySelector('.ff-cursor-hand')?.classList.remove('opacity-0');
-    });
+  setSelected(0);
+
+  menuItems.forEach((item, i) => {
+    item.addEventListener('mouseenter', () => setSelected(i));
+    item.addEventListener('focusin', () => setSelected(i));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target as HTMLElement | null)?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (window.scrollY > window.innerHeight * 0.5) return;
+
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setSelected(selectedIndex + 1);
+      playCursorSound();
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setSelected(selectedIndex - 1);
+      playCursorSound();
+    } else if (e.key === 'Enter' && document.activeElement === document.body) {
+      e.preventDefault();
+      const link = menuItems[selectedIndex]?.querySelector<HTMLAnchorElement>('a');
+      link?.click();
+    }
   });
 </script>
 

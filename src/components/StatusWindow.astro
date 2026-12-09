@@ -51,7 +51,9 @@ const en = portfolioContent.en;
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 font-mono text-xs">
           {pt.character.metrics.map((metric, mIdx) => (
             <div class="p-2 rounded bg-slate-100/80 dark:bg-crystal-900/60 border border-slate-200 dark:border-crystal-800 text-center">
-              <div class="font-bold text-slate-900 dark:text-white text-sm text-amano-cyan dark:text-crystal-blue">
+              <div class="font-bold text-slate-900 dark:text-white text-sm text-amano-cyan dark:text-crystal-blue"
+                   data-pt={metric.value}
+                   data-en={en.character.metrics[mIdx].value}>
                 {metric.value}
               </div>
               <div class="text-[10px] text-slate-500 dark:text-slate-400 leading-tight mt-0.5"

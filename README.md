@@ -23,7 +23,7 @@ O objetivo deste portfólio é unir **rigor técnico de engenharia de software**
 
 ### Destaques da Arquitetura:
 * **Zero JS por padrão (Islands Architecture):** Renderização estática com Astro 5, garantindo pontuação máxima de performance no Lighthouse e carregamento instantâneo.
-* **Web Audio API Procedural:** Efeitos sonoros retrô sintetizados em tempo real via JavaScript nativo (sem requisições externas de áudio nem peso de arquivos MP3/WAV).
+* **Web Audio API Procedural (Opt-in):** Efeitos sonoros retrô sintetizados em tempo real via JavaScript nativo (`FX OFF` por padrão, ativáveis no cabeçalho), sem requisições externas nem peso de arquivos MP3/WAV.
 * **Internacionalização (i18n) Dinâmica:** Suporte completo e reativo para Português (PT) e Inglês (EN) com persistência em `localStorage`.
 * **Dark / Light Mode Temático:** Paleta de alto contraste inspirada em arte conceitual em aquarela (Amano Light) e cristais de fantasia (Crystal Dark).
 
@@ -33,15 +33,16 @@ O objetivo deste portfólio é unir **rigor técnico de engenharia de software**
 
 | Projeto | Stack Principal | Destaque de Engenharia / Impacto |
 | :--- | :--- | :--- |
-| **Plataforma de Gestão Corporativa** *(Motorola / UFAC)* | Java (Spring Boot), Angular 19, MySQL | RBAC contextual por projeto com JWT, modelagem de 6 entidades e 30+ endpoints REST. |
-| **Operação Queimadas: Pipeline Concorrente** *(BrasNAM/SBC)* | Python, Concorrência, spaCy, LDA | Mineração resiliente de +136k posts do Bluesky com taxa zero de falhas. **Artigo publicado na SBC**. |
-| **RefAgent-Py: Refatoração com Multi-Agentes** *(PPGCC/UFAC)* | Python, Ollama, LLMs, RefactorBench | Orquestração de 4 agentes especializados (Planejador, Gerador, Compilador e Testador) em GPU local (RTX 5080) com +62% em testes. |
+| **Plataforma SIGA de Gestão Corporativa** *(Motorola / UFAC)* | Java (Spring Boot), Angular 19, MySQL | RBAC contextual por projeto com JWT, modelagem de 6 entidades e 30+ endpoints REST. |
+| **RefAgent-Py: Refatoração com Multi-Agentes** *(PPGCC/UFAC)* | Python, Ollama, AST, mypy/Pylint, PyTest | 4 agentes locais em GPU RTX 5080; 68,8% no RefactorBench (16 tarefas) e +62% em testes no Flask (17 arquivos). *(Manuscrito)* |
+| **Percepções sobre Desmatamento e Queimadas no Brasil** *(XV BraSNAM / SBC 2026)* | Python, Concorrência, spaCy, LeIA, LDA | Mineração resiliente de +126 mil posts (126.164 coletadas) no Bluesky com taxa zero de falhas. **Artigo publicado na SBC (`DOI: 10.5753/brasnam.2026.22262`)**. |
+| **Transformers, Deep Learning & NLP Lab** *(PPGCC/UFAC)* | Python, TensorFlow/Keras, PyTorch, Hugging Face | Transformer Encoder-Decoder Text-to-Image (~700k params, Cross-Attention), AG News (90,48% Macro F1) e NLP com PyTorch. |
 | **API REST de Gestão Patrimonial** *(INSS)* | Python, Django REST Framework, ORM | Modelagem de 9 entidades relacionais, auditoria de manutenções e automação de exportação em CSV. |
+| **Inferência Fuzzy para Temperatura de Postagens** | Python, Scikit-Fuzzy, NLTK, TextBlob | Sistema Mamdani de 27 regras validado sobre 732 postagens reais. |
 | **BDD Biblioteca: Testes Automatizados** *(IARTES/Motorola)* | Java, Cucumber, Gherkin, JUnit 5, TDD | Modelagem de regras de negócio, testes de aceitação BDD com Gherkin e TDD com JUnit 5. |
 | **Anima Ultima — Companion App** | TypeScript, Ionic 8, Angular 20, Dexie.js | Arquitetura offline-first com autosave em IndexedDB. **[Live Demo na Vercel](https://anima-ultima-aplica-o-mobile-para-f.vercel.app/home)**. |
 | **Deck & Dice — App Android Nativo** | Java (SDK 34), Canvas 2D, Room Database | Motor de avaliação de expressões de dados e renderização gráfica 2D customizada. |
 | **Mini-CRM Orientado a Eventos** | PHP, Laravel 10, Reverb WebSockets | Filas assíncronas desacopladas (Jobs), Observers e atualizações live via WebSockets. |
-| **Inferência Fuzzy para Temperatura de Postagens** | Python, Scikit-Fuzzy, NLTK, TextBlob | Sistema Mamdani de 27 regras com superfície de decisão contínua não-linear. |
 
 ---
 

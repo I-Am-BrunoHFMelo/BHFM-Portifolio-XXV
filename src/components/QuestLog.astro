@@ -42,9 +42,9 @@ const en = portfolioContent.en;
           <div class="space-y-1">
             <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
               <span class="px-2.5 py-0.5 rounded bg-sky-500/10 border border-sky-500/30 text-sky-700 dark:text-crystal-blue font-bold uppercase"
-                    data-pt={`ESTUDO DE CASO 0${idx + 1}`}
-                    data-en={`CASE STUDY 0${idx + 1}`}>
-                ESTUDO DE CASO 0{idx + 1}
+                    data-pt={`ESTUDO DE CASO ${String(idx + 1).padStart(2, '0')}`}
+                    data-en={`CASE STUDY ${String(idx + 1).padStart(2, '0')}`}>
+                ESTUDO DE CASO {String(idx + 1).padStart(2, '0')}
               </span>
               <span class="text-slate-500 dark:text-slate-400 font-medium"
                     data-pt={quest.period}
@@ -89,7 +89,7 @@ const en = portfolioContent.en;
                 class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-mono font-bold rounded bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-300 dark:border-emerald-700/60 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 transition-colors"
               >
                 <span>📄</span>
-                <span data-pt="Artigo SBC (BrasNAM)" data-en="SBC Paper (BrasNAM)">Artigo SBC (BrasNAM)</span>
+                <span data-pt="Artigo SBC (BraSNAM 2026)" data-en="SBC Paper (BraSNAM 2026)">Artigo SBC (BraSNAM 2026)</span>
               </a>
             )}
             {quest.liveUrl && (
@@ -157,8 +157,10 @@ const en = portfolioContent.en;
         <!-- Tech Stack Tags -->
         <div class="pt-4 border-t border-slate-200 dark:border-crystal-800/80 flex flex-wrap items-center gap-1.5">
           <span class="text-xs font-mono text-slate-400 mr-2">Stack:</span>
-          {quest.stack.map((tech) => (
-            <span class="px-2.5 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-crystal-900 border border-slate-200 dark:border-crystal-800 text-slate-700 dark:text-slate-300">
+          {quest.stack.map((tech, tIdx) => (
+            <span class="px-2.5 py-1 text-[11px] font-mono rounded bg-slate-100 dark:bg-crystal-900 border border-slate-200 dark:border-crystal-800 text-slate-700 dark:text-slate-300"
+                  data-pt={tech}
+                  data-en={en.mainQuests[idx].stack[tIdx]}>
               {tech}
             </span>
           ))}
@@ -188,9 +190,9 @@ const en = portfolioContent.en;
             <!-- Metadata Row -->
             <div class="flex flex-wrap items-center gap-2 text-[11px] font-mono">
               <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/30 text-sky-700 dark:text-crystal-blue font-bold uppercase"
-                    data-pt={`PROJETO 0${idx + 1}`}
-                    data-en={`PROJECT 0${idx + 1}`}>
-                PROJETO 0{idx + 1}
+                    data-pt={`PROJETO ${String(idx + 1).padStart(2, '0')}`}
+                    data-en={`PROJECT ${String(idx + 1).padStart(2, '0')}`}>
+                PROJETO {String(idx + 1).padStart(2, '0')}
               </span>
               <span class="text-slate-400">•</span>
               <span class="text-slate-500 dark:text-slate-400"
@@ -229,8 +231,10 @@ const en = portfolioContent.en;
             <!-- Tech Tags -->
             <div class="flex flex-wrap items-center gap-1.5 pt-1">
               <span class="text-[10px] font-mono text-slate-400 uppercase tracking-wider mr-1">Stack:</span>
-              {quest.stack.map((tech) => (
-                <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-100 dark:bg-crystal-900 border border-slate-200 dark:border-crystal-800 text-slate-700 dark:text-slate-300">
+              {quest.stack.map((tech, tIdx) => (
+                <span class="px-2 py-0.5 text-[10px] font-mono rounded bg-slate-100 dark:bg-crystal-900 border border-slate-200 dark:border-crystal-800 text-slate-700 dark:text-slate-300"
+                      data-pt={tech}
+                      data-en={en.sideQuests[idx].stack[tIdx]}>
                   {tech}
                 </span>
               ))}

@@ -38,7 +38,11 @@ const en = portfolioContent.en;
               {cat.category}
             </h3>
           </div>
-          <span class="text-[11px] font-mono text-slate-400">ÁREA 0{cIdx + 1}</span>
+          <span class="text-[11px] font-mono text-slate-400"
+                data-pt={`ÁREA ${String(cIdx + 1).padStart(2, '0')}`}
+                data-en={`AREA ${String(cIdx + 1).padStart(2, '0')}`}>
+            ÁREA {String(cIdx + 1).padStart(2, '0')}
+          </span>
         </div>
 
         <!-- Skills List in Category -->

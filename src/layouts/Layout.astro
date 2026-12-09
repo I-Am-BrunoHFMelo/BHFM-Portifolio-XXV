@@ -21,9 +21,18 @@ const {
     <meta name="description" content={description} />
     
     <!-- Open Graph / Meta -->
+    <link rel="canonical" href="https://bhfm-portifolio-xxv.vercel.app/" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bhfm-portifolio-xxv.vercel.app/" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
+    <meta property="og:image" content="https://bhfm-portifolio-xxv.vercel.app/og-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="https://bhfm-portifolio-xxv.vercel.app/og-preview.png" />
     
     <!-- Google Fonts: Cinzel (FF Header), Playfair Display (Quotes), Inter (Body), JetBrains Mono (Code/Stats) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,21 +72,25 @@ const {
     <script>
       import { initAudio, setSoundEnabled, playCursorSound, playConfirmSound } from '../utils/sound';
 
-      // Audio setup
+      // Audio setup (FX OFF by default; opt-in via toggle or persisted preference)
       const soundBtn = document.getElementById('sound-toggle');
-      let soundActive = true; // FX ON by default
+      let soundActive = localStorage.getItem('ff_sound') === 'on';
 
-      // Show FX ON state immediately (AudioContext will init on first user gesture)
       updateSoundUI();
 
-      // Lazily initialize AudioContext on first user interaction (Web Audio API requirement)
-      document.addEventListener('click', () => {
-        initAudio();
-        setSoundEnabled(true);
-      }, { once: true });
+      // If user previously opted in, lazily resume AudioContext on first interaction
+      if (soundActive) {
+        document.addEventListener('click', (e) => {
+          if ((e.target as HTMLElement)?.closest('#sound-toggle')) return;
+          initAudio();
+          setSoundEnabled(true);
+        }, { once: true });
+      }
 
-      soundBtn?.addEventListener('click', () => {
+      soundBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
         soundActive = !soundActive;
+        localStorage.setItem('ff_sound', soundActive ? 'on' : 'off');
         setSoundEnabled(soundActive);
         updateSoundUI();
       });
@@ -102,15 +115,20 @@ const {
           if (soundActive) playCursorSound();
         });
         el.addEventListener('click', () => {
+          if (el.id === 'sound-toggle') return;
           if (soundActive) playConfirmSound();
         });
       });
 
       // Language Switcher Logic
-      function applyLanguage(targetLang) {
+      function applyLanguage(targetLang: string) {
         localStorage.setItem('ff_lang', targetLang);
         document.documentElement.setAttribute('data-lang', targetLang);
-        
+        document.documentElement.lang = targetLang === 'en' ? 'en' : 'pt-BR';
+        document.title = targetLang === 'en'
+          ? 'Bruno Henrique Freitas de Melo | R&D Software Engineer (Backend, Fullstack & AI)'
+          : 'Bruno Henrique Freitas de Melo | Engenheiro de Software P&D (Backend, Fullstack & IA)';
+
         // Update text content
         document.querySelectorAll('[data-pt]').forEach((el) => {
           const ptText = el.getAttribute('data-pt');
@@ -119,6 +137,17 @@ const {
             el.innerHTML = enText;
           } else if (targetLang === 'pt' && ptText) {
             el.innerHTML = ptText;
+          }
+        });
+
+        // Update dynamic titles and aria-labels
+        document.querySelectorAll('[data-title-pt]').forEach((el) => {
+          const titlePt = el.getAttribute('data-title-pt');
+          const titleEn = el.getAttribute('data-title-en');
+          const nextTitle = targetLang === 'en' ? titleEn : titlePt;
+          if (nextTitle) {
+            el.setAttribute('title', nextTitle);
+            el.setAttribute('aria-label', nextTitle);
           }
         });
 
