@@ -211,28 +211,31 @@ const {
 
       // ── Konami Code Easter Egg ────────────────────────────────────────────
       // ↑ ↑ ↓ ↓ ← → ← → B A
-      const KONAMI = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];
-      let konamiIdx = 0;
+      const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+      const konamiBuffer: string[] = [];
+      let konamiTimer: ReturnType<typeof setTimeout> | undefined;
       const konamiMsg = document.getElementById('konami-msg');
+
       document.addEventListener('keydown', (e) => {
-        if (e.key === KONAMI[konamiIdx]) {
-          konamiIdx++;
-          if (konamiIdx === KONAMI.length) {
-            konamiIdx = 0;
-            if (konamiMsg) {
-              konamiMsg.style.opacity = '1';
-              konamiMsg.style.transform = 'translateX(-50%) translateY(-8px)';
-              konamiMsg.style.pointerEvents = 'auto'; // allow clicking the link
-              if (soundActive) playConfirmSound();
-              setTimeout(() => {
-                konamiMsg.style.opacity = '0';
-                konamiMsg.style.transform = 'translateX(-50%) translateY(0)';
-                konamiMsg.style.pointerEvents = 'none';
-              }, 8000); // 8 seconds to click
-            }
+        const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+        konamiBuffer.push(key);
+        if (konamiBuffer.length > KONAMI.length) {
+          konamiBuffer.shift();
+        }
+        if (konamiBuffer.length === KONAMI.length && KONAMI.every((k, i) => konamiBuffer[i] === k)) {
+          konamiBuffer.length = 0;
+          if (konamiMsg) {
+            if (konamiTimer) clearTimeout(konamiTimer);
+            konamiMsg.style.opacity = '1';
+            konamiMsg.style.transform = 'translateX(-50%) translateY(-8px)';
+            konamiMsg.style.pointerEvents = 'auto'; // allow clicking the link
+            if (soundActive) playConfirmSound();
+            konamiTimer = setTimeout(() => {
+              konamiMsg.style.opacity = '0';
+              konamiMsg.style.transform = 'translateX(-50%) translateY(0)';
+              konamiMsg.style.pointerEvents = 'none';
+            }, 8000); // 8 seconds to click
           }
-        } else {
-          konamiIdx = e.key === KONAMI[0] ? 1 : 0;
         }
       });
     </script>
